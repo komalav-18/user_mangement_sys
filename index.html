@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fridge Management System</title>
+<link rel="icon" href="https://png.pngtree.com/png-clipart/20241124/original/pngtree-stocked-fridge-png-image_17288166.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+<div class="dashboard">
+    <div class="sidebar">
+        <div class="webpagename">
+            <i class="fa-solid fa-house-signal"></i>
+            <div class="webpagealign">
+                <h4>FreshHome</h3>
+                <p>Smart Fridge</p>
+            </div>
+        </div>
+        <div class="activeaccount">
+            <h4>Active Account</h4>
+            <div class="accountinfo">
+                <div class="profile">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/018/742/015/small_2x/minimal-profile-account-symbol-user-interface-theme-3d-icon-rendering-illustration-isolated-in-transparent-background-png.png">
+                </div>
+                <div class="accname">
+                    <h5><b>Mark</b></h5>
+                    <p>Dad</p>
+                </div>
+            </div>
+        </div>
+        <div class="menu">
+            <nav>
+                <ul>
+                    <li class="active">
+                        <i class="fa-solid fa-cube"></i>
+                        <a href="index.html">Fridge</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-shop"></i>
+                        <a href="shopping.html">Shopping</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-utensils"></i>
+                        <a href="cooking.html">Cooking</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-bell"></i>
+                        <a href="#">Alerts</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-house-user"></i>
+                        <a href="#">Family</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+</div>
+<div class="mainview">
+    <h1>Mark's Fridge</h1>
+    <p>Showing all items - 8 need attention</p>
+    <div class="categories">
+        <button class="active">All</button>
+        <button>Mine(5)</button>
+        <button>Expiring(8)</button>
+        <button>Dairy</button>
+        <button>Produce</button>
+        <button>Meat</button>
+        <button>Beverages</button>
+        <button>Healthy</button>
+        <button>Junk</button>
+    </div>
+    <div class="card-container">
+        <div class="card">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/066/396/366/small/refreshing-glass-of-milk-isolated-on-transparent-background-a-wholesome-drink-png.png">
+            <h4>Whole Milk</h4>
+            <p class="quantity">1 Ltr</p>
+            <div class="card-info">
+                <span class="days">3d</span>
+                <span class="type">Dairy</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwPxyQlFbymgawM0YVX3TLA1gYYSHJeA1PKgDIf9VykA&s=10" alt="Yogurt">
+            <h4>Greek Yogurt</h4>
+            <p class="quantity">2 Cups</p>
+            <div class="card-info">
+                <span class="days">1d</span>
+                <span class="type">Dairy</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0i5F6ZCRZfXyv9DCYusGCHZptZwGLXWz6vxr-xdVHXq6pHj-A7QR2Qyw&s=10" alt="Cheese">
+            <h4>Cheddar Cheese</h4>
+            <p class="quantity">250 g</p>
+            <div class="card-info">
+                <span class="days">11d</span>
+                <span class="type">Dairy</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://img.magnific.com/premium-psd/freshly-sliced-chicken-breast-with-parsley-garnish-isolated-transparent-background_645192-3170.jpg?semt=ais_hybrid&w=740&q=80" alt="Chicken breast">
+            <h4>Chicken Breast</h4>
+            <p class="quantity">1kg</p>
+            <div class="card-info">
+                <span class="days">1d</span>
+                <span class="type produce">Meat</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXR3AcSObMM10oD9N1LnBEwNm_ni7ZWCZDiR28AYfQfQ&s" alt="Spinach">
+            <h4>Baby Spinach</h4>
+            <p class="quantity">1 Bag</p>
+            <div class="card-info">
+                <span class="days">1d</span>
+                <span class="type produce">Produce</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/067/617/912/small/single-red-apple-with-green-leaf-and-water-droplets-isolated-on-white-background-useful-for-food-nutrition-and-healthy-eating-concepts-photo.jpg" alt="Apple">
+            <h4>Apple</h4>
+            <p class="quantity">1 kg</p>
+            <div class="card-info">
+                <span class="days">1d</span>
+                <span class="type produce">Produce</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO8-nVxpLoKC6qbWOXimOiHdsFr1jw2XVPL0JLuq3G6pAKGzs2Fg-f22X2&s=10" alt="Carrot">
+            <h4>Carrot</h4>
+            <p class="quantity">1/2 kg</p>
+            <div class="card-info">
+                <span class="days">1d</span>
+                <span class="type produce">Produce</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://img.magnific.com/free-photo/chocolate-turron-nougat-with-puffed-rice-christmas-isolated-white-background_123827-28732.jpg?semt=ais_test_b&w=740&q=80" alt="Chocolate">
+            <h4>Chocolate</h4>
+            <p class="quantity">5 Packets</p>
+            <div class="card-info">
+                <span class="days">20 d</span>
+                <span class="type produce">Snacks</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnDkLV54WI3l6mN_RzXwLHzBQ2cgYOFHc4WOcLKnnUmXNDmc4WWxfAeXo&s=10" alt="Mint">
+            <h4>Mint</h4>
+            <p class="quantity">20 leaves</p>
+            <div class="card-info">
+                <span class="days">4d</span>
+                <span class="type produce">Produce</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1P4gS9udZCnpe7y55p_w3SvIqHfACa3D7MlpL1QW8F90g2_eX09bt8x3Y&s=10" alt="Milkmaid">
+            <h4>Milk Maid</h4>
+            <p class="quantity">1</p>
+            <div class="card-info">
+                <span class="days">2d</span>
+                <span class="type produce">Dairy</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/066/396/366/small/refreshing-glass-of-milk-isolated-on-transparent-background-a-wholesome-drink-png.png">
+            <h4>Whole Milk</h4>
+            <p class="quantity">1 Ltr</p>
+            <div class="card-info">
+                <span class="days">3d</span>
+                <span class="type">Dairy</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwPxyQlFbymgawM0YVX3TLA1gYYSHJeA1PKgDIf9VykA&s=10" alt="Yogurt">
+            <h4>Greek Yogurt</h4>
+            <p class="quantity">2 Cups</p>
+            <div class="card-info">
+                <span class="days">1d</span>
+                <span class="type">Dairy</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0i5F6ZCRZfXyv9DCYusGCHZptZwGLXWz6vxr-xdVHXq6pHj-A7QR2Qyw&s=10" alt="Cheese">
+            <h4>Cheddar Cheese</h4>
+            <p class="quantity">250 g</p>
+            <div class="card-info">
+                <span class="days">11d</span>
+                <span class="type">Dairy</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://img.magnific.com/premium-psd/freshly-sliced-chicken-breast-with-parsley-garnish-isolated-transparent-background_645192-3170.jpg?semt=ais_hybrid&w=740&q=80" alt="Chicken breast">
+            <h4>Chicken Breast</h4>
+            <p class="quantity">1kg</p>
+            <div class="card-info">
+                <span class="days">1d</span>
+                <span class="type produce">Meat</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXR3AcSObMM10oD9N1LnBEwNm_ni7ZWCZDiR28AYfQfQ&s" alt="Spinach">
+            <h4>Baby Spinach</h4>
+            <p class="quantity">1 Bag</p>
+            <div class="card-info">
+                <span class="days">1d</span>
+                <span class="type produce">Produce</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/067/617/912/small/single-red-apple-with-green-leaf-and-water-droplets-isolated-on-white-background-useful-for-food-nutrition-and-healthy-eating-concepts-photo.jpg" alt="Apple">
+            <h4>Apple</h4>
+            <p class="quantity">1 kg</p>
+            <div class="card-info">
+                <span class="days">1d</span>
+                <span class="type produce">Produce</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO8-nVxpLoKC6qbWOXimOiHdsFr1jw2XVPL0JLuq3G6pAKGzs2Fg-f22X2&s=10" alt="Carrot">
+            <h4>Carrot</h4>
+            <p class="quantity">1/2 kg</p>
+            <div class="card-info">
+                <span class="days">1d</span>
+                <span class="type produce">Produce</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://img.magnific.com/free-photo/chocolate-turron-nougat-with-puffed-rice-christmas-isolated-white-background_123827-28732.jpg?semt=ais_test_b&w=740&q=80" alt="Chocolate">
+            <h4>Chocolate</h4>
+            <p class="quantity">5 Packets</p>
+            <div class="card-info">
+                <span class="days">20 d</span>
+                <span class="type produce">Snacks</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnDkLV54WI3l6mN_RzXwLHzBQ2cgYOFHc4WOcLKnnUmXNDmc4WWxfAeXo&s=10" alt="Mint">
+            <h4>Mint</h4>
+            <p class="quantity">20 leaves</p>
+            <div class="card-info">
+                <span class="days">4d</span>
+                <span class="type produce">Produce</span>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1P4gS9udZCnpe7y55p_w3SvIqHfACa3D7MlpL1QW8F90g2_eX09bt8x3Y&s=10" alt="Milkmaid">
+            <h4>Milk Maid</h4>
+            <p class="quantity">1</p>
+            <div class="card-info">
+                <span class="days">2d</span>
+                <span class="type produce">Dairy</span>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+</body>
+</html>
