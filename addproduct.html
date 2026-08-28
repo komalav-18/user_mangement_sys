@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+     .addprodu{
+        display: flex;
+        flex-direction: column;
+        margin-top: 10px;
+     }
+     input{
+        margin-top: 10px;
+     }
+    </style>
+    <script src="addproduct.js" defer></script>
+</head>
+<body>
+    <div class="dashboard">
+      <div class="sidebar">
+        <div class="webpagename">
+            <i class="fa-solid fa-house-signal"></i>
+            <div class="webpagealign">
+                <h4>FreshHome</h3>
+                <p>Smart Fridge</p>
+            </div>
+        </div>
+        <div class="activeaccount">
+            <h4>Active Account</h4>
+            <div class="accountinfo">
+                <div class="profile">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/018/742/015/small_2x/minimal-profile-account-symbol-user-interface-theme-3d-icon-rendering-illustration-isolated-in-transparent-background-png.png">
+                </div>
+                <div class="accname">
+                    <h5><b>Mark</b></h5>
+                    <p>Dad</p>
+                </div>
+            </div>
+        </div>
+        <div class="menu">
+            <nav>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-cube"></i>
+                        <a href="index.html">Fridge</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-shop"></i>
+                        <a href="shopping.html">Shopping</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-utensils"></i>
+                        <a href="cooking.html">Cooking</a>
+                    </li>
+                    <li class="active">
+                        <i class="fa-solid fa-bell"></i>
+                        <a href="addproduct.html">Add Produt</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-house-user"></i>
+                        <a href="#">Family</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+</div>
+    <div class="addprodu" id="addprod">
+        <h1>ADD PRODUCT</h1>
+        <form class="form" id="form">
+            <label>Product Image</label>
+            <input type="file" id = "prodimage" required accept="image/*"><br>
+            <label>Product Name</label>
+            <input type="text" id="prodname" placeholder="Enter Product Name" required><br>
+            <label>Expiry Date</label>
+            <input type="date" id="exdate" required><br>
+            <label class="qn" id="qnn">Quantity</label>
+            <input type="number" id="quantity" required min="1" placeholder="Enter Quantity"><br>
+            <label>Product Type</label>
+            <select required style="margin-top: 10px;" id="prodtype">
+                <option value="">Select type</option>
+                <option value="Dairy">Dairy</option>
+                <option value="Produce">Produce</option>
+                <option value="Meat">Meat</option>
+                <option value="Snacks">Snakcs</option>
+                <option value="Other">other</option>          
+            </select><br>
+            <button type="submit" style="margin-top: 10px;" id="addprodubtn">Add Product</button>
+        </form>
+    </div>
+    </div>
+</body>
+</html>

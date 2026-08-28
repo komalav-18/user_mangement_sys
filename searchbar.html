@@ -1,0 +1,70 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple search bar</title>
+    <style>
+        body{
+            font-family: sans-serif;
+        }  
+        #search {
+            width: 300px;
+            padding: 10px;
+            font-size: 16px;
+        }
+        #result {
+            margin-top:20px;
+        }
+        mark {
+            background-color:orange;
+            color:black;
+        }
+        #message {
+            color: red;
+        }
+    </style>
+ </head>
+ <body>
+    <input type="text" id="search" placeholder="search">
+    <p id="message"></p>
+    <p id="para">The Seven Wonders of the World are famous landmarks that represent
+        remarkable achievements in architecture, engineering, and human
+        creativity. The Great Wall of China is a huge defensive structure
+        built across northern China and is one of the most famous landmarks
+        in the world. Petra in Jordan is an ancient city famous for its
+        buildings carved into rose-colored rock. Christ the Redeemer in
+        Brazil is a large statue of Jesus Christ overlooking the city of
+        Rio de Janeiro. Machu Picchu in Peru is an ancient Inca site located
+        high in the Andes Mountains and is known for its beautiful scenery
+        and impressive stone construction. Chichen Itza in Mexico was an
+        important city of the ancient Maya civilization and is famous for
+        its large pyramid called El Castillo. The Colosseum in Rome, Italy,
+        is an ancient ac++mphitheater that was used for public spectacles and
+        remains one of the most recognizable structures from the Roman Empire.
+        The Taj Mahal in India is a famous white marble monument built in
+        Agra and is widely known for its beautiful</p>
+ <script>
+    const search = document.getElementById("search");
+    const result = document.getElementById("para");
+    const msg = document.getElementById("message");
+    const org = result.textContent;
+    search.addEventListener("input",function(){
+        const searched = search.value.trim();
+        if(searched===""){
+            result.innerHTML=org;
+            message.textContent="";
+            return;
+        }
+       const regex = new RegExp("(" + searched.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")","gi");
+        if (regex.test(org)) {
+                result.innerHTML = org.replace(regex,"<mark>$1</mark>");
+                msg.textContent = "";
+            } else {
+                result.innerHTML = org;
+                msg.textContent = "No results found";
+            }
+    })
+ </script>
+</body>
+ </html>
